@@ -1,0 +1,28 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+  background-color: white;
+}
+
+body {
+    width: 75vw;
+    height: 100vh;
+    background-color: beige;
+    border: 2px solid red;
+    margin: 5px auto;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border: 2px solid red;
+}
+
+button {
+    background-color: aliceblue;
+}
